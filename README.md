@@ -1,4 +1,4 @@
-# Aishwarya Sini Lal — Developer & Product Portfolio
+# Aiswarya Sini Lal — Developer & Product Portfolio
 
 Responsive dark-themed engineering portfolio of a final-year B.Tech CSE student at IIIT Jabalpur.
 
